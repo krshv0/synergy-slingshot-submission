@@ -27,7 +27,6 @@ export {
   ScrollToBottomButton,
   ErrorBanner,
   ChatSidebar,
-  ContextBanner,
   MessageNavigationPanel,
   NavigationTrigger,
   MessageBlockWrapper,
